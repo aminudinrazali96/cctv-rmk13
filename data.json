@@ -1,5 +1,5 @@
 {
- "dijana": "2026-11-20T09:20",
+ "dijana": "2026-11-27T14:24",
  "excel_diubah": "2026-10-20T07:32",
  "ringkasan": {
   "ptj": 54,
@@ -1411,7 +1411,7 @@
  ],
  "nama_tidak_dikenali": [],
  "gantt": {
-  "rujukan": "Jadual Pelaksanaan Projek pembekal (Current Project Status, dikemas kini 16/11/2026) · garis rujukan: Enclosure G UM.FC/FSD/PC/612/16/2026/11",
+  "rujukan": "Jadual Pelaksanaan Projek pembekal (Current Project Status, dikemas kini 27/11/2026) · garis rujukan: Enclosure G UM.FC/FSD/PC/612/16/2026/11",
   "mula_w1": "2026-09-07",
   "minggu": 30,
   "seksyen_julat": {
@@ -1433,7 +1433,7 @@
      "status": "selesai",
      "peratus": 100,
      "tarikh_siap": "2026-09-07",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: 19/08/2026 · Surat Setuju Terima 7/9/2026"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: 19/08/2026 · Surat Setuju Terima 7/9/2026"
     },
     "wajaran": 0.01,
     "jadual_pembekal": "19/08/2026",
@@ -1454,7 +1454,7 @@
      "status": "selesai",
      "peratus": 100,
      "tarikh_siap": "2026-09-22",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: 22/09/2026 · Mesyuarat kick-off 22/9/2026, Bilik Mesyuarat Azalea, FBL"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: 22/09/2026 · Mesyuarat kick-off 22/9/2026, Bilik Mesyuarat Azalea, FBL"
     },
     "wajaran": 0.01,
     "jadual_pembekal": "22/09/2026",
@@ -1472,7 +1472,7 @@
      2
     ],
     "sebenar": {
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: Sep – Okt 2026* · Output untuk dikira selesai: (1) jadual dasar bertarikh ikut tarikh PO, mula dan tamat setiap aktiviti; (2) urutan pemasangan ikut PTj/zon (54 PTj); (3) carta organisasi pasukan projek; (4) pengesahan JTD (minit mesyuarat atau surat).",
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: Sep – Okt 2026* · Output untuk dikira selesai: (1) jadual dasar bertarikh ikut tarikh PO, mula dan tamat setiap aktiviti; (2) urutan pemasangan ikut PTj/zon (54 PTj); (3) carta organisasi pasukan projek; (4) pengesahan JTD (minit mesyuarat atau surat).",
      "peratus": 100,
      "status": "selesai"
     },
@@ -1493,7 +1493,7 @@
      4
     ],
     "sebenar": {
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: Sep – Okt 2026* · Output untuk dikira selesai: (1) BOQ muktamad ikut kontrak item 2.1–3.1, termasuk 40 suis tambahan (2.13.9) dan 1 kamera ALPR model sama + 1 lesen peranti tambahan tanpa kos kepada UM (2.6.14); (2) model dan nombor part sama seperti tawaran; (3) agihan kamera, titik kabel baharu dan suis ikut PTj; (4) senarai kamera sedia ada yang disahkan rosak; (5) lead time OEM setiap item; (6) pengesahan JTD. BOM aksesori pemasangan boleh diminta bersama. Pesanan hanya selepas kelulusan bahan dan PO.",
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: Sep – Okt 2026* · Output untuk dikira selesai: (1) BOQ muktamad ikut kontrak item 2.1–3.1, termasuk 40 suis tambahan (2.13.9) dan 1 kamera ALPR model sama + 1 lesen peranti tambahan tanpa kos kepada UM (2.6.14); (2) model dan nombor part sama seperti tawaran; (3) agihan kamera, titik kabel baharu dan suis ikut PTj; (4) senarai kamera sedia ada yang disahkan rosak; (5) lead time OEM setiap item; (6) pengesahan JTD. BOM aksesori pemasangan boleh diminta bersama. Pesanan hanya selepas kelulusan bahan dan PO.",
      "peratus": 100,
      "status": "selesai"
     },
@@ -1516,7 +1516,7 @@
     "sebenar": {
      "peratus": 100,
      "status": "selesai",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: 14/09 – 20/10/2026"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: 14/09 – 20/10/2026"
     },
     "wajaran": 0.07,
     "jadual_pembekal": "14/09 – 20/10/2026",
@@ -1577,7 +1577,7 @@
     "sebenar": {
      "peratus": 100,
      "status": "selesai",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: 01/10 – 29/10/2026"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: 01/10 – 29/10/2026"
     },
     "wajaran": 0.05,
     "jadual_pembekal": "01/10 – 29/10/2026",
@@ -1618,7 +1618,7 @@
     "sebenar": {
      "peratus": 100,
      "status": "selesai",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: Okt – Nov 2026*"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: Okt – Nov 2026*"
     },
     "wajaran": 0.05,
     "jadual_pembekal": "Okt – Nov 2026*",
@@ -1651,7 +1651,7 @@
     "sebenar": {
      "peratus": 100,
      "status": "selesai",
-     "catatan": "Laporan status pembekal 16/11/2026: Completed (100%) · jadual pembekal: Nov 2026*"
+     "catatan": "Laporan status pembekal 27/11/2026: Completed (100%) · jadual pembekal: Nov 2026*"
     },
     "wajaran": 0.02,
     "jadual_pembekal": "Nov 2026*",
@@ -1699,8 +1699,8 @@
      13
     ],
     "sebenar": {
-     "peratus": 4.9,
-     "catatan": "Laporan status pembekal 16/11/2026: In progress (4.9%) · jadual pembekal: 26/10/2026 – Feb 2027 · Tarikh ikut Cadangan Tarikh Pemasangan Kabel pembekal: 54 PTj, 507 unit CCTV, 2/11/2026 – 1/1/2027 (9 minggu; lihat tab Jadual kabel). Asal kick-off: 15/10 – 13/12/2026. Tiada laporan kemajuan Weststar setakat 4/11/2026; dianggap 0% (keputusan pengguna). Kemas kini bila angka diterima.",
+     "peratus": 13,
+     "catatan": "Laporan status pembekal 27/11/2026: In progress (13%) · jadual pembekal: 26/10/2026 – Feb 2027 · Tarikh ikut Cadangan Tarikh Pemasangan Kabel pembekal: 54 PTj, 507 unit CCTV, 2/11/2026 – 1/1/2027 (9 minggu; lihat tab Jadual kabel). Asal kick-off: 15/10 – 13/12/2026. Tiada laporan kemajuan Weststar setakat 4/11/2026; dianggap 0% (keputusan pengguna). Kemas kini bila angka diterima.",
      "status": "berjalan"
     },
     "ringkas": "Jadual kabel pembekal: 54 PTj · 507 unit · 2/11/2026 – 1/1/2027",
@@ -1756,7 +1756,7 @@
     "wajaran": 0.04,
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: November 2026 · Tarikh dipinda ke Disember 2026 (disahkan pengguna 20/11/2026): CCTV dijangka tiba pertengahan Disember; jadual asal pembekal November 2026."
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: November 2026 · Tarikh dipinda ke Disember 2026 (disahkan pengguna 20/11/2026): CCTV dijangka tiba pertengahan Disember; jadual asal pembekal November 2026."
     },
     "tarikh_pindaan": [
      "2026-12-01",
@@ -1839,7 +1839,7 @@
     "sebenar": {
      "peratus": 1.4,
      "status": "berjalan",
-     "catatan": "Laporan status pembekal 16/11/2026: In progress (1.4%) · jadual pembekal: Nov 2026 – Feb 2027"
+     "catatan": "Laporan status pembekal 27/11/2026: In progress (1.4%) · jadual pembekal: Nov 2026 – Feb 2027"
     },
     "wajaran": 0.2,
     "jadual_pembekal": "Nov 2026 – Feb 2027",
@@ -1889,7 +1889,7 @@
     "wajaran": 0.03,
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Februari 2027"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Februari 2027"
     },
     "jadual_pembekal": "Februari 2027",
     "status_teks": "Not started"
@@ -1927,7 +1927,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Nov 2026 – Feb 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Nov 2026 – Feb 2027*"
     },
     "wajaran": 0.08,
     "jadual_pembekal": "Nov 2026 – Feb 2027*",
@@ -1946,7 +1946,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Dis 2026 – Feb 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Dis 2026 – Feb 2027*"
     },
     "wajaran": 0.07,
     "jadual_pembekal": "Dis 2026 – Feb 2027*",
@@ -1978,7 +1978,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
     },
     "wajaran": 0.06,
     "jadual_pembekal": "Feb – Mac 2027*",
@@ -2062,7 +2062,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
     },
     "wajaran": 0.04,
     "jadual_pembekal": "Feb – Mac 2027*",
@@ -2095,7 +2095,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Feb – Mac 2027*"
     },
     "wajaran": 0.02,
     "jadual_pembekal": "Feb – Mac 2027*",
@@ -2165,7 +2165,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
     },
     "wajaran": 0.01,
     "jadual_pembekal": "Mac 2027*",
@@ -2224,7 +2224,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
     },
     "wajaran": 0.01,
     "jadual_pembekal": "Mac 2027*",
@@ -2243,7 +2243,7 @@
     ],
     "sebenar": {
      "peratus": 0,
-     "catatan": "Laporan status pembekal 16/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
+     "catatan": "Laporan status pembekal 27/11/2026: Not started (0%) · jadual pembekal: Mac 2027*"
     },
     "wajaran": 0.01,
     "jadual_pembekal": "Mac 2027*",
@@ -2268,8 +2268,8 @@
   "po": "2026-11-16",
   "spesifikasi": "Jadual Pematuhan Spesifikasi Teknikal CCTV 1010 Unit (FINAL)",
   "status_pembekal": {
-   "tarikh_laporan": "2026-11-16",
-   "keseluruhan": 26.2,
+   "tarikh_laporan": "2026-11-27",
+   "keseluruhan": 27.6,
    "sumber": "Jadual_Cabling_Status_CCTV_UM (1).xlsx (OneDrive pembekal)"
   },
   "mula_kerja_sebenar": "2026-11-16",
@@ -2303,7 +2303,7 @@
     "kabel_siap": 7,
     "pasang_siap": 7,
     "status": "selesai",
-    "catatan": "Pemasangan: loaner unit already deploy, and waiting for CCTV arrived at mid december"
+    "catatan": "Kabel: mula 02/11, siap 05/11 · Pemasangan: loaner unit already deploy, and waiting for CCTV arrived at mid december"
    },
    {
     "bil": 2,
@@ -2311,10 +2311,10 @@
     "ptj": "Fakulti Kejuruteraan (FK)",
     "unit": 38,
     "mula": "2026-11-05",
-    "kabel_siap": 18,
+    "kabel_siap": 38,
     "pasang_siap": 0,
-    "status": "berjalan",
-    "catatan": "Kabel: setakat 18/11 RJ45 termination di block A,B,C,D,E,J,K,G,R"
+    "status": "selesai",
+    "catatan": "Kabel: setakat 23/11 RJ45 termination di block A,B,C,D,E,J,K,G,R,L, M,N,P,U,V,W,Q,X,Y · mula 06/11, siap 23/11"
    },
    {
     "bil": 3,
@@ -2457,8 +2457,10 @@
     "ptj": "Fakulti Pergigian",
     "unit": 20,
     "mula": "2026-11-24",
-    "kabel_siap": 0,
-    "pasang_siap": 0
+    "kabel_siap": 6,
+    "pasang_siap": 0,
+    "status": "berjalan",
+    "catatan": "Kabel: mula 25/11"
    },
    {
     "bil": 19,
@@ -2601,8 +2603,10 @@
     "ptj": "Rimba Ilmu",
     "unit": 8,
     "mula": "2026-12-09",
-    "kabel_siap": 0,
-    "pasang_siap": 0
+    "kabel_siap": 5,
+    "pasang_siap": 0,
+    "status": "berjalan",
+    "catatan": "Kabel: 3 Point akan disambung apabila kerja renovation selesai · mula 24/11"
    },
    {
     "bil": 35,
@@ -2646,8 +2650,10 @@
     "ptj": "Kolej Kediaman Ketiga Belas - KK13 (3 Blok)",
     "unit": 15,
     "mula": "2026-12-14",
-    "kabel_siap": 0,
-    "pasang_siap": 0
+    "kabel_siap": 2,
+    "pasang_siap": 0,
+    "status": "berjalan",
+    "catatan": "Kabel: mula 26/11"
    },
    {
     "bil": 40,
@@ -2673,8 +2679,10 @@
     "ptj": "Apartment Jepun (AJ)",
     "unit": 8,
     "mula": "2026-12-14",
-    "kabel_siap": 0,
-    "pasang_siap": 0
+    "kabel_siap": 8,
+    "pasang_siap": 0,
+    "status": "selesai",
+    "catatan": "Kabel: mula 25/11, siap 26/11"
    },
    {
     "bil": 43,
@@ -2786,11 +2794,11 @@
    }
   ],
   "kemajuan": {
-   "tarikh_laporan": "2026-11-16",
+   "tarikh_laporan": "2026-11-27",
    "sumber": "Jadual_Cabling_Status_CCTV_UM (1).xlsx (OneDrive pembekal)",
    "kabel": [
     507,
-    25
+    66
    ],
    "pasang": [
     507,
